@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T20:00:06Z",
+  "scraped_at": "2026-12-02T04:05:29Z",
   "sources": {
     "senate": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
     "house": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
@@ -5902,10 +5902,10 @@
         "district": "30",
         "pvi": -25.0,
         "pvi_label": "D+25",
-        "incumbent": "Jasmine Crockett",
-        "inc_status": "running",
+        "incumbent": "None (new seat)",
+        "inc_status": "open",
         "party": "D",
-        "status": "Incumbent retired torun for U.S. Senate.Democratic hold.",
+        "status": "",
         "ratings": {}
       },
       {
@@ -5948,10 +5948,10 @@
         "district": "33",
         "pvi": -18.0,
         "pvi_label": "D+18",
-        "incumbent": "Julie JohnsonRedistricted from the32nd district",
-        "inc_status": "open",
+        "incumbent": "Jasmine CrockettRedistricted from the30th district",
+        "inc_status": "running",
         "party": "D",
-        "status": "Incumbent lost renomination.Democratic hold.",
+        "status": "Incumbent retired torun for U.S. Senate.Democratic hold.",
         "ratings": {}
       },
       {
