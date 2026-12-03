@@ -1,6 +1,6 @@
 {
   "model": "600 in-house model — district/state presidential lean + poll fundamentals, correlated Monte Carlo",
-  "generated": "2026-12-02T04:06:47Z",
+  "generated": "2026-12-03T08:47:17Z",
   "environment": {
     "election": "2026-11-03",
     "days_to_election": 0.0,
@@ -16854,8 +16854,8 @@
         "leader": "D",
         "margin": 1.7,
         "calibration": null,
-        "dem_pct": 61.8,
-        "rep_pct": 38.2,
+        "dem_pct": 62.0,
+        "rep_pct": 38.0,
         "ind_pct": 0.0,
         "dem_name": null,
         "rep_name": null,
@@ -18048,7 +18048,7 @@
       },
       {
         "seats": 209,
-        "pct": 3.1
+        "pct": 3.0
       },
       {
         "seats": 211,
