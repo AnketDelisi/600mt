@@ -1,6 +1,6 @@
 {
   "model": "600 in-house model — district/state presidential lean + poll fundamentals, correlated Monte Carlo",
-  "generated": "2026-12-07T20:35:18Z",
+  "generated": "2026-12-08T19:23:05Z",
   "environment": {
     "election": "2026-11-03",
     "days_to_election": 0.0,
@@ -23101,15 +23101,6 @@
               "rep": 49.0
             },
             {
-              "pollster": "SoCal Strategies",
-              "dates": "September 12–13, 2026",
-              "partisan": "R",
-              "sample": 649,
-              "population": "LV",
-              "dem": 44.0,
-              "rep": 52.0
-            },
-            {
               "pollster": "ReconMR/ Siena University",
               "dates": "September 8–11, 2026",
               "sample": 614,
@@ -23233,15 +23224,6 @@
               "population": "LV",
               "dem": 44.0,
               "rep": 51.0
-            },
-            {
-              "pollster": "SoCal Strategies",
-              "dates": "June 21, 2026",
-              "partisan": "R",
-              "sample": 800,
-              "population": "LV",
-              "dem": 42.0,
-              "rep": 54.0
             },
             {
               "pollster": "University of Texas /Texas Politics Project",
