@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T22:57:49Z",
+  "scraped_at": "2026-12-13T22:41:06Z",
   "senate": {
     "Alabama": {
       "dem": 36.6,
@@ -4930,7 +4930,7 @@
           "ind": 37.0
         },
         {
-          "pollster": "Public Opinon Strategies",
+          "pollster": "Public Opinion Strategies",
           "dates": "October 12–16, 2026",
           "partisan": "R",
           "sample": 500,
