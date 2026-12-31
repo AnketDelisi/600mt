@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T14:55:10Z",
+  "scraped_at": "2026-12-31T15:06:35Z",
   "sources": {
     "senate": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
     "house": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
@@ -3428,7 +3428,7 @@
         "incumbent": "Kelly Morrison",
         "inc_status": "running",
         "party": null,
-        "status": "",
+        "status": "Incumbent re-elected, but resigning after being appointed to theU.S. Senate.",
         "ratings": {}
       },
       {
